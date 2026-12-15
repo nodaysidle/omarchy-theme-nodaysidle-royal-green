@@ -1,0 +1,11 @@
+# Afterburn-inspired visual effects for omarchy-theme-nodaysidle-royal-green
+rotate_speed = 100
+glow_range = 14
+glow_power = 3
+glow_alpha = "50"
+dim = 0.08
+cursor_fx = "aurora"
+ember_style = "rise"
+ember_flare = "D4AF37"
+ember_ember = "52B788"
+ember_rust = "2E8B57"

@@ -19,7 +19,7 @@ Anchored in a deep peat and spruce-noir ground with polished champagne gold and 
 | **Elevated Atelier** | `#142018` | Elevated card surfaces, popups, and active tab fills |
 | **Champagne Gold** | `#D4AF37` | Primary luxury accent (active borders, clocks, key indicators) |
 | **Emerald Spark** | `#4ADE80` | Active workspace indicators, connected status, git clean |
-| **Racing Green** | `#2E8B57` | Syntax strings, directory trees, success signals |
+| **Racing Green** | `#2F8F59` | Syntax strings, directory trees, success signals |
 | **Terracotta Rust** | `#D98236` | Warnings, telemetry alerts, branch indicators |
 | **Atelier Ivory** | `#ECEADD` | Primary crisp typography (JetBrains Mono Nerd Font) |
 | **Muted Sage** | `#718274` | Hairline borders, secondary metadata, comments |
